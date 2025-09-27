@@ -9,3 +9,6 @@ __pycache__/
 
 # Archivos de tu editor de código
 .vscode/
+
+# Ignorar el folder 
+programa python/

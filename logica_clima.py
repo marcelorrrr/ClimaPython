@@ -7,12 +7,9 @@ URL_BASE = "http://api.openweathermap.org/data/2.5/weather"
 def convertir_timestamp(ts):
     return datetime.fromtimestamp(ts).strftime('%H:%M:%S')
 
-# --- NUEVA FUNCIÓN TRADUCTORA ---
 def grados_a_direccion(grados):
     """Convierte grados meteorológicos a un punto cardinal (N, NE, E, etc.)."""
     direcciones = ["Norte", "Noreste", "Este", "Sureste", "Sur", "Suroeste", "Oeste", "Noroeste"]
-    # Cada sector es 360 / 8 = 45 grados.
-    # Calculamos el índice en la lista de direcciones.
     indice = round(grados / 45) % 8
     return direcciones[indice]
 
