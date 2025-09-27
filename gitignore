@@ -1,0 +1,11 @@
+# Archivos de PyInstaller
+/dist
+/build
+*.spec
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de tu editor de código
+.vscode/
