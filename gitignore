@@ -1,6 +1,7 @@
 # Archivos de PyInstaller
 /dist
 /build
+/programa python
 *.spec
 
 # Archivos de Python
